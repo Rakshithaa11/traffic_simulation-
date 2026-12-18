@@ -311,15 +311,6 @@ Without this repeated loop, the scene would be static.
 | Procedural generation | Creating objects and variation through code rather than manually modelling every object |
 | Heuristic | A practical rule or approximation used to make a decision |
 
-## 14. How to study the source
 
-Try these small experiments after making a backup:
 
-1. Change `GREEN`, `YELLOW` or `ALL_RED` and observe the signal timing.
-2. Reduce `SOLO_PEDS` or `CROSS_CARS` and compare performance.
-3. Change a color in `CAR_COLORS`.
-4. Change a shop name in `SHOP_NAMES`.
-5. Change the initial camera position.
-6. Temporarily comment out one environment-generation loop and see which objects disappear.
 
-Change one setting at a time. This makes it easier to understand cause and effect.
