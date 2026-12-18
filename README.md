@@ -89,8 +89,6 @@ busy-street/
     └── features.md
 ```
 
-The `docs/` files in this documentation bundle are new documentation files. Add them to your project. A `screenshots/` folder is also useful once you capture images from your own running simulation.
-
 ## Run it locally
 
 You need Node.js and npm installed.
