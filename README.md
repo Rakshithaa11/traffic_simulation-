@@ -84,9 +84,7 @@ busy-street/
 ├── src/
 │   ├── main.js
 │   └── style.css
-    ├── architecture.md
-    ├── code-explanation.md
-    └── features.md
+
 ```
 
 ## Run it locally
