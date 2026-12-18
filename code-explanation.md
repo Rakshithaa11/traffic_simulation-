@@ -1,4 +1,4 @@
-# Beginner-Friendly Code Explanation
+# Code Explanation
 
 This guide explains the main ideas in `src/main.js` in the same broad order as the source. You do not need to understand every line at once. Read one section, find the matching section comment in the JavaScript file, and then follow the variables it uses.
 
