@@ -7,7 +7,7 @@ A browser-based 3D simulation of a busy Indian marketplace street and road junct
 
 The project brings together a detailed street environment, moving vehicles, pedestrians, traffic signals, and a day/night lighting mode. It is intended as a visual simulation and learning project—not as a calibrated traffic-engineering or real-world traffic-prediction system.
 
-> **Start here:** This README explains the project at a high level. If you are new to the code, continue with [`docs/code-explanation.md`](docs/code-explanation.md).
+> **Start here:** This README explains the project at a high level. If you are new to the code, continue with [`docs/code-explanation.md`](code-explanation.md).
 
 ## Contents
 
@@ -71,7 +71,7 @@ At a high level:
 5. The simulation update functions calculate signal phases, vehicle movement and pedestrian movement.
 6. The animation loop repeatedly updates the scene and asks Three.js to render the next frame.
 
-See [`docs/architecture.md`](docs/architecture.md) for a diagram and [`docs/code-explanation.md`](docs/code-explanation.md) for a guided tour of the source.
+See [`architecture.md`](architecture.md) for a diagram and [`code-explanation.md`](code-explanation.md) for a guided tour of the source.
 
 ## Project structure
 
@@ -84,7 +84,6 @@ busy-street/
 ├── src/
 │   ├── main.js
 │   └── style.css
-└── docs/
     ├── architecture.md
     ├── code-explanation.md
     └── features.md
