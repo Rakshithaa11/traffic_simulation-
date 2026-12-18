@@ -96,18 +96,3 @@ The user can orbit the scene, pan where supported, move along the street using t
 
 The initial settings in `main.js` define the number of cars, bikes and pedestrians. Lowering these counts can help on slower computers. `ROAD_RES` controls the density of road mesh subdivisions; a larger value creates fewer vertices and can reduce construction cost, at the expense of surface detail.
 
-## Suggested screenshots for the repository
-
-Capture these from the actual running project and save them under a `screenshots/` folder:
-
-1. `market-street.png` — view down the shop-lined market street.
-2. `junction.png` — intersection with vehicles and traffic signals.
-3. `pedestrians.png` — pedestrians and roadside stalls.
-4. `night-mode.png` — the same scene after switching to night.
-5. `traffic-closeup.png` — close view of vehicles and road surface details.
-
-To display an image in the README after adding it, use:
-
-```md
-![Marketplace street](screenshots/market-street.png)
-```
